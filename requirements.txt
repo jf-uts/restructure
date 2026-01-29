@@ -1,0 +1,23 @@
+flask 
+flask-sqlalchemy 
+flask-login 
+pymysql
+pytz
+APScheduler
+flask_apscheduler
+APScheduler
+pandas 
+openpyxl
+gspread 
+google-auth
+
+pip install gspread google-auth
+pip install oauth2client
+
+pip install playwright
+playwright install chromium
+pip install python-docx
+pip install playwright
+playwright install chromium
+pip install docx2pdf
+pip install pywin32
